@@ -82,10 +82,10 @@ Run `.venv\Scripts\python.exe -m unittest -v`. The tests check accounts, securit
 search, photos and the full borrow, swap and free process.
 
 ## 10. Screenshots
-![Browse](docs/screenshots/home.png)
-![Item](docs/screenshots/item.png)
-![Requests](docs/screenshots/requests.png)
-![Mobile size](docs/screenshots/mobile.png)
+![Browse](screenshots/home.png)
+![Item](screenshots/item.png)
+![Requests](screenshots/requests.png)
+![Mobile size](screenshots/mobile.png)
 
 ## 11. Limits and future work
 The portal now runs on one computer at `127.0.0.1`. To let everyone use it, it must be
